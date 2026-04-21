@@ -73,6 +73,53 @@ export default [
     ],
   },
   {
+    path: '/marketing',
+    name: 'marketing',
+    icon: 'gift',
+    routes: [
+      {
+        path: '/marketing',
+        redirect: '/marketing/seckill',
+      },
+      {
+        name: 'marketing-seckill',
+        icon: 'thunderbolt',
+        path: '/marketing/seckill',
+        component: './marketing/seckill',
+      },
+      {
+        name: 'marketing-seckill-detail',
+        path: '/marketing/seckill/detail',
+        component: './marketing/seckill/detail',
+        hideInMenu: true,
+      },
+      {
+        name: 'marketing-coupon',
+        icon: 'tag',
+        path: '/marketing/coupon',
+        component: './marketing/coupon',
+      },
+      {
+        name: 'marketing-coupon-detail',
+        path: '/marketing/coupon/detail',
+        component: './marketing/coupon/detail',
+        hideInMenu: true,
+      },
+      {
+        name: 'marketing-promotion',
+        icon: 'percentage',
+        path: '/marketing/promotion',
+        component: './marketing/promotion',
+      },
+      {
+        name: 'marketing-promotion-detail',
+        path: '/marketing/promotion/detail',
+        component: './marketing/promotion/detail',
+        hideInMenu: true,
+      },
+    ],
+  },
+  {
     path: '/',
     redirect: '/order/list',
   },

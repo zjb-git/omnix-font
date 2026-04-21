@@ -8,4 +8,11 @@ export default {
   'menu.order.order-list': '订单列表',
   'menu.order.order-detail': '订单详情',
   'menu.order.order-refund': '退款管理',
+  'menu.marketing': '营销中心',
+  'menu.marketing.marketing-seckill': '秒杀活动',
+  'menu.marketing.marketing-seckill-detail': '秒杀活动详情',
+  'menu.marketing.marketing-coupon': '优惠券管理',
+  'menu.marketing.marketing-coupon-detail': '优惠券详情',
+  'menu.marketing.marketing-promotion': '满减/满折',
+  'menu.marketing.marketing-promotion-detail': '满减/满折详情',
 };
